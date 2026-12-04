@@ -1,0 +1,23 @@
+{
+  "point": "compute.providers",
+  "serviceRef": "claude-subscription",
+  "contractVersion": "1.0.0",
+  "providerKey": "claude-subscription",
+  "displayName": "Claude 订阅",
+  "brand": "claude",
+  "protocol": "anthropic-messages",
+  "endpointMode": "plugin-proxy",
+  "wireProfile": {
+    "temperature": "default-only",
+    "promptCache": "transport-managed",
+    "thinkingParameters": "transport-managed",
+    "turnContextWire": "system-notice"
+  },
+  "notice": {
+    "title": "仅供个人自用",
+    "body": "本机使用已登录的 Claude Code。所选账号决定可用模型、用量和额度，请核对 Claude Code 里的额外用量设置。",
+    "requireAcknowledgement": true
+  },
+  "replacesBuiltinCredentialSource": "claude-oauth",
+  "pollIntervalSeconds": 60
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "description": "Claude 订阅插件管理界面持久化的来源选择。",
+  "type": "object",
+  "required": ["selected"],
+  "additionalProperties": false,
+  "properties": {
+    "selected": {
+      "type": "string",
+      "pattern": "^(?:auto|default|cac:[^/\\\\]+)$",
+      "description": "auto 跟随 cac 当前环境，default 固定本机默认登录，cac:名称固定指定环境。"
+    }
+  }
+}
