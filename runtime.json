@@ -1,0 +1,12 @@
+{
+  "protocol": "mcp",
+  "serviceRef": "claude-subscription",
+  "tools": [],
+  "launch": {
+    "transport": "stdio",
+    "command": "node",
+    "args": [
+      "launcher.mjs"
+    ]
+  }
+}
