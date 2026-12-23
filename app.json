@@ -2,7 +2,7 @@
   "id": "claude-subscription-provider",
   "name": "Claude 订阅",
   "productKind": "plugin",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "entrypoints": [],
   "placementPolicy": {
     "showInMyApps": false,

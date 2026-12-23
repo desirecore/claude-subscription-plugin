@@ -22,4 +22,4 @@ Messages 参数校验、HTTP 响应和 MCP 工具桥复用 [claude-code-to-api](
 
 ## 发布来源与许可
 
-本仓库的 0.1.2 来源于 DesireCore 主仓 PR #6991 的合并提交 `244ac4469355cd4feb597ee94c85b81fab995db4`。独立发布归档增加 DesireCore 许可与上游署名，沿用原版插件运行代码。使用或重新分发前请阅读 [DesireCore License](LICENSE) 和 [上游 MIT 许可](LICENSE.upstream)。归档只分发插件源码和锁文件，原版 Claude Code 与 SDK 由安装者从其上游发行渠道准备。
+本仓库的 0.1.3 运行代码来源于 DesireCore 主仓 PR #6991 的合并提交 `244ac4469355cd4feb597ee94c85b81fab995db4`，依赖锁来源于 PR #9646 的合并提交 `b60b14ebddce71d1d49612a5bf3a9203ed2ef6dd`。独立发布归档增加 DesireCore 许可与上游署名，沿用原版插件运行代码。使用或重新分发前请阅读 [DesireCore License](LICENSE) 和 [上游 MIT 许可](LICENSE.upstream)。归档只分发插件源码和锁文件，原版 Claude Code 与 SDK 由安装者从其上游发行渠道准备。
